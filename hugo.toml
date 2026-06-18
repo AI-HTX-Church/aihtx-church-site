@@ -1,3 +1,16 @@
-baseURL = 'https://example.org/'
+theme = "hugo-split-theme"
+
+contentDir = "content"
+layoutDir = "layouts"
+publishDir = "public"
+buildDrafts = false
+baseURL = "https://aihtx.church/"
+canonifyURLs = true
+title = "AI (All Inclusive) Church"
+
 languageCode = 'en-us'
-title = 'My New Hugo Site'
+
+[[params.visual.image]]
+  enable = true
+  file = "assests/s3.webp"
+  position = "center center"
